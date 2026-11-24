@@ -7,7 +7,8 @@
 
 **Guides**
 
-*   [Task guide](Task-guide)
+*   [Importing a spreadsheet](Importing-a-spreadsheet)
+*   [Showing table cells safely](Showing-table-cells-safely)
 
 **Troubleshooting**
 
@@ -15,7 +16,9 @@
 
 **Reference**
 
-*   [Reference](Reference)
+*   [Configuration](Configuration)
+*   [Triggers](Triggers)
+*   [The sanitize\_table\_cell modifier](The-sanitize_table_cell-modifier)
 *   [README](https://github.com/UAMS-Web/aether-tables#readme)
 
 **Project**
